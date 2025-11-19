@@ -1,0 +1,7 @@
+{
+  "name": "ISP Visit Report & Survey",
+  "description": "A comprehensive tool for ISP field agents to log visits, report internal observations, and collect customer satisfaction surveys with AI-powered analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
